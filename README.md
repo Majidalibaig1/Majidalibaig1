@@ -14,11 +14,12 @@
 
 ## 🌸 About me
 
-I'm a **Computer Science** student who likes turning ideas into working projects.
+I'm a **Computer Science** undergraduate at the University of Management and Technology (UMT) in Lahore, Pakistan. I work on machine learning and computer vision, from recognizing architectural heritage in photos to segmenting vertebrae in CT scans.
 
-- 🤖 Exploring artificial intelligence and machine learning
-- 👁️ Interested in deep learning and computer vision
-- 🔬 Passionate about research
+- 📄 First author of a preprint, [Architectural Heritage Recognition with Deep Learning](https://doi.org/10.21203/rs.3.rs-11226008/v1)
+- 🔬 Now studying how well diabetes prediction models generalize across populations, using explainable AI
+- 📝 Peer reviewer for the *International Journal of Architectural Computing* (SAGE)
+- 🏅 National-level athlete in tchoukball and mas-wrestling
 
 > Learn continuously, build fearlessly, and create technology that makes a difference.
 
