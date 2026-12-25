@@ -33,7 +33,7 @@ Compared ANN and CNN approaches for recognizing architectural heritage with deep
 </tr>
 </table>
 
-**Research interests:** medical image analysis, computer vision, explainable AI, bioinformatics, natural language processing
+**Research interests:** medical image analysis, computer vision, explainable AI, bioinformatics, natural language processing, environmental engineering
 
 ## 🌙 Selected projects
 
