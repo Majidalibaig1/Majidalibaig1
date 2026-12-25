@@ -65,15 +65,17 @@ I'm a **Computer Science** student who likes turning ideas into working projects
 
 <div align="center">
 
+<p align="center">
 <a href="https://github.com/Majidalibaig1"><img src="https://img.shields.io/badge/GitHub-Follow-EB6F92?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/majid-ali-baig-112770228"><img src="https://img.shields.io/badge/LinkedIn-Connect-C4A7E7?style=flat-square" alt="LinkedIn"/></a>
+<a href="mailto:alymajid40@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EB6F92?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 <!-- Fill in a username, then move that line out of this comment.
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-Connect-EB6F92?style=flat-square" alt="LinkedIn"/></a>
 <a href="https://x.com/YOUR_X_USERNAME"><img src="https://img.shields.io/badge/X-Follow-EB6F92?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"><img src="https://img.shields.io/badge/Instagram-Follow-EB6F92?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME"><img src="https://img.shields.io/badge/TikTok-Follow-EB6F92?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"/></a>
 <a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME"><img src="https://img.shields.io/badge/YouTube-Subscribe-EB6F92?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-EB6F92?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 -->
 
 </div>
