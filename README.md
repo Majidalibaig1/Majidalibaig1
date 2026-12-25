@@ -54,8 +54,6 @@ I'm a **Computer Science** student who likes turning ideas into working projects
 
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Majidalibaig1&theme=rose_pine" alt="Contribution activity"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Majidalibaig1&hide_border=true&background=191724&ring=EB6F92&fire=EB6F92&currStreakLabel=EBBCBA&sideLabels=EBBCBA&currStreakNum=E0DEF4&sideNums=E0DEF4&dates=908CAA" alt="GitHub streak"/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Majidalibaig1/Majidalibaig1/output/github-contribution-grid-snake-dark.svg"/>
   <img width="98%" src="https://raw.githubusercontent.com/Majidalibaig1/Majidalibaig1/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph"/>
