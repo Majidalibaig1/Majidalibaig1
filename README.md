@@ -2,11 +2,13 @@
 
 <img src="assets/banner.svg" width="100%" alt="Majid Ali Baig: Computer Science, AI and Computer Vision"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=EB6F92&center=true&vCenter=true&width=600&height=45&lines=Exploring+AI+and+machine+learning;Curious+about+how+computers+see;Always+learning%2C+always+building" alt="Exploring AI and machine learning. Curious about how computers see. Always learning, always building."/>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=EB6F92&center=true&vCenter=true&width=600&height=45&lines=Exploring+AI+and+machine+learning;Curious+about+how+computers+see;Always+learning%2C+always+building" alt="Exploring AI and machine learning. Curious about how computers see. Always learning, always building."/></p>
 
+<p align="center">
 <img src="https://img.shields.io/github/followers/Majidalibaig1?label=followers&style=flat-square&color=EB6F92&labelColor=191724" alt="GitHub followers"/>
 <img src="https://img.shields.io/github/stars/Majidalibaig1?label=stars&style=flat-square&color=C4A7E7&labelColor=191724" alt="GitHub stars"/>
 <img src="https://komarev.com/ghpvc/?username=Majidalibaig1&label=profile+views&color=EB6F92&style=flat-square" alt="Profile views"/>
+</p>
 
 </div>
 
@@ -32,11 +34,11 @@ I'm a **Computer Science** student who likes turning ideas into working projects
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css&theme=dark" alt="Python, C++, C, Java, JavaScript, HTML, CSS"/>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css&theme=dark" alt="Python, C++, C, Java, JavaScript, HTML, CSS"/></p>
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,flask,fastapi&theme=dark" alt="PyTorch, TensorFlow, OpenCV, scikit-learn, Flask, FastAPI"/>
+<p align="center"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,flask,fastapi&theme=dark" alt="PyTorch, TensorFlow, OpenCV, scikit-learn, Flask, FastAPI"/></p>
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,git,github,vscode,linux,docker,anaconda&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Firebase, Git, GitHub, VS Code, Linux, Docker, Anaconda"/>
+<p align="center"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,git,github,vscode,linux,docker,anaconda&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Firebase, Git, GitHub, VS Code, Linux, Docker, Anaconda"/></p>
 
 </div>
 
