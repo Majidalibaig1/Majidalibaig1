@@ -26,6 +26,9 @@ I'm a **Computer Science** student who likes turning ideas into working projects
 
 | Project | What it does |
 |:--|:--|
+| [City surveillance system](https://github.com/Majidalibaig1/city-surveillance-system) | Detects unusual events in city video feeds with Python and OpenCV |
+| [UMT chatbot](https://github.com/Majidalibaig1/umt-chatbot) | Unofficial chatbot that answers questions about UMT Lahore programs, fees and admissions |
+| [Food rescue matcher](https://github.com/Majidalibaig1/food-rescue-matcher) | Matches surplus food with nearby organizations, using AI text classification |
 | [Hospital management system](https://github.com/Majidalibaig1/hospital-management-system) | Patient records and billing |
 | [Library management system](https://github.com/Majidalibaig1/library-management-system) | Books, members and loans |
 | [Smart traffic control system](https://github.com/Majidalibaig1/smart-traffic-control-system) | Traffic light controller built from logic gates |
