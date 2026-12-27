@@ -60,7 +60,7 @@ Compared ANN and CNN approaches for recognizing architectural heritage with deep
 </tr>
 </table>
 
-**More:** [UMT chatbot](https://github.com/Majidalibaig1/umt-chatbot) · [Library management system](https://github.com/Majidalibaig1/library-management-system) · [Campus network simulation](https://github.com/Majidalibaig1/campus-network-simulation) · [Fitness tracking app](https://github.com/Majidalibaig1/fitness-tracking-app)
+**More:** [Awaaz: Urdu/English app for low-literacy users](https://github.com/Majidalibaig1/awaaz-visual-app) · [UMT chatbot](https://github.com/Majidalibaig1/umt-chatbot) · [Library management system](https://github.com/Majidalibaig1/library-management-system) · [Campus network simulation](https://github.com/Majidalibaig1/campus-network-simulation) · [Fitness tracking app](https://github.com/Majidalibaig1/fitness-tracking-app)
 
 ## 🌸 Experience
 
