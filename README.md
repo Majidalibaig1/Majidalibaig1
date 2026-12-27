@@ -9,7 +9,7 @@
 
 I'm a **Computer Science** undergraduate (2023–2027) at the University of Management and Technology (UMT), Lahore, Pakistan. I want to build machine learning that holds up outside the dataset it was trained on, especially in medicine.
 
-**🎓 I'm looking for graduate research opportunities in machine learning, computer vision and medical imaging.**
+**🎓 I'm looking for graduate research opportunities in machine learning, computer vision, medical imaging and environmental engineering.**
 
 ## 🔬 Research
 
