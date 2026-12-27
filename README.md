@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Majid Ali Baig: Machine Learning, Computer Vision and Medical Imaging"/>
+<img src="assets/banner.svg" width="100%" alt="Majid Ali Baig: Tech Enthusiast"/>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=EB6F92&center=true&vCenter=true&width=600&height=45&lines=Making+sense+of+medical+images;Building+models+people+can+trust;Teaching+computers+to+see" alt="Making sense of medical images. Building models people can trust. Teaching computers to see."/></p>
 
